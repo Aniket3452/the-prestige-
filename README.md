@@ -1,3 +1,5 @@
+The idea for this project actually came from watching Christopher Nolan's The Prestige. In the movie, the rival magicians use complex ciphers based on secret keywords to encode their magic tricks and journals so no one else can steal their methods. I wanted to see if I could recreate the exact type of encryption they used to hide their secrets, which led me to building this Vigenère cipher script.
+
 # Vigenère Cipher Script
 
 A simple Python script I put together to encrypt and decrypt secret messages using a custom keyword. Instead of a basic shift cipher where every letter moves by the exact same amount, this uses a Vigenère cipher, meaning the shift changes based on the letters of the keyword.
