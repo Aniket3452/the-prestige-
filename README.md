@@ -14,6 +14,6 @@ If you encrypt, it takes your message, applies the math to scramble the letters 
 2. Open up your terminal or command prompt.
 3. Run the script:
    ```bash
-   python cipher.py
+   python CRPTO.py
    ```
 4. Type `e` to encrypt or `d` to decrypt, then type out your message.
